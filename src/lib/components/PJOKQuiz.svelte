@@ -159,10 +159,10 @@ const percentage = $derived(correctCount * 2.5);
 						</div>
 
 						<div class="intro-stat">
-							<span class="intro-stat-number">100</span>
+							<span class="intro-stat-number">2,5</span>
 							<div>
-								<strong>Nilai maksimal</strong>
-								<small>Penilaian berdasarkan persentase</small>
+								<strong>Sistem penilaian</strong>
+								<small>Setiap jawaban benar bernilai 2,5 poin</small>
 							</div>
 						</div>
 					</div>

@@ -157,8 +157,8 @@
             key: 'history',
             icon: '◷',
             color: '#A8C8B7',
-            available: false,
-            href: ''
+            available: true,
+            href: '/subjects/sejarah'
         },
         {
             key: 'english',

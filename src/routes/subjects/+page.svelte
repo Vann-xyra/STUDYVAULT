@@ -44,7 +44,7 @@
             key: 'history',
             icon: '◷',
             color: '#A8C8B7',
-            href: ''
+            href: '/subjects/sejarah'
         },
         {
             key: 'english',
