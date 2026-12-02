@@ -50,13 +50,13 @@
             key: 'english',
             icon: 'EN',
             color: '#D6BD8A',
-            href: ''
+            href: '/subjects/bahasa-inggris'
         },
         {
             key: 'japanese',
             icon: 'あ',
             color: '#A8C8B7',
-            href: ''
+            href: '/subjects/bahasa-jepang'
         },
         {
             key: 'civics',

@@ -164,15 +164,15 @@
             key: 'english',
             icon: 'EN',
             color: '#D6BD8A',
-            available: false,
-            href: ''
+            available: true,
+            href: '/subjects/bahasa-inggris'
         },
         {
            key: 'japanese',
            icon: 'あ',
            color: '#A8C8B7',
-           available: false,
-           href: ''
+           available:  true,
+           href: '/subjects/bahasa-jepang'
         },
         {
             key: 'civics',
